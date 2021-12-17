@@ -1,4 +1,4 @@
-## Parameters of bndplot
+## Parameters of bndplot (`Bands.py`)
 
 - datafile is the bands.dat.gnu file generated from band.x
 - fermi is the Fermi energy
@@ -11,3 +11,9 @@
 - use linestyle='dashed' to manually set the linestyle of the band structure plot. Useful to plot two band structure together for comparison
 - use range=[-5,5] to set the energy range for plotting the band structure
 - use legend='Si, PBE' to set the legend of the bands
+
+## `Run.py`
+- This file must be included in the same folder as that of `bands.py`.
+- `si.bands.dat.gnu` is the input file.
+- Set parameters needed for plotting.
+- This file must be run to obtain the plot.
