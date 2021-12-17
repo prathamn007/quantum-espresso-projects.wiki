@@ -17,3 +17,8 @@
 - `si.bands.dat.gnu` is the input file.
 - Set parameters needed for plotting.
 - This file must be run to obtain the plot.
+
+## Final Band Structure plot
+- The final band structure plot is shown below:
+
+<img src="https://i.imgur.com/3qwMONY.png" width="600">
