@@ -1,1 +1,3 @@
 * [Project-3.2- Silicon DOS and Band Gap](https://github.com/prathamn007/quantum-espresso-projects/wiki/Project-3.2--Silicon-DOS-and-Band-Gap)
+* [Project 3.3- Silicon Band Structure](https://github.com/prathamn007/quantum-espresso-projects/wiki/Project-3.3--Silicon-Band-Structure)
+* [Project 3.4- Silicon Band Structure plotting using Python](https://github.com/prathamn007/quantum-espresso-projects/wiki/Project-3.4--Silicon-Band-Structure-plotting-using-Python)
