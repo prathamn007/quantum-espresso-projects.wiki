@@ -1,5 +1,3 @@
-# Project 3.2- Silicon DOS and Band Gap
-
 ## STEPS INVOLVED
 
 1. _scf_ calculation
