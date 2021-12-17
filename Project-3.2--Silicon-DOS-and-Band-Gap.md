@@ -28,4 +28,4 @@
 ## Calculation
 
 - The theoretical value of band gap of Si is 1.17 eV. 
-![](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%3Fid%3DOIP.VeaeqtAPfyJtw0_neF3TBQHaE8%26pid%3DApi&f=1)
+![](https://i.imgur.com/7mYJ5nh.png)
